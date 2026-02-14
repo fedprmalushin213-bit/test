@@ -1,0 +1,6 @@
+faker
+pytest
+pytest-playwright
+playwright
+python-dotenv
+pytest-base-url
